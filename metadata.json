@@ -1,0 +1,6 @@
+{
+  "name": "Haider Irfan Portfolio",
+  "description": "A cinematic portfolio and gallery for filmmaker haider Irfan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
